@@ -8,6 +8,9 @@ const T = {
     heroContact: 'Contact Us',
     facts: ['Sea, air and road', 'Customs and dry port clearance', 'Addis Ababa, Ethiopia'],
     since: 'Based in Addis Ababa since 2013',
+    storyTitle: 'Transport, documents and customs, handled together',
+    storyText: 'Moving cargo takes more than a truck. We work alongside you on transport, paperwork and customs, so you know what is happening at every step.',
+    storyLink: 'More about us',
     map: { label: 'Route diagram from Addis Ababa', hub: 'Addis Ababa', sea: 'Sea port', dry: 'Dry port', air: 'Air cargo', road: 'Road' },
     servicesTitle: 'Our Services',
     services: [
@@ -36,6 +39,9 @@ const T = {
     heroContact: 'ያግኙን',
     facts: ['በባህር፣ በአየርና በየብስ', 'የጉምሩክና የደረቅ ወደብ ማስፈጸሚያ', 'አዲስ አበባ፣ ኢትዮጵያ'],
     since: 'በአዲስ አበባ የሚገኝ ድርጅት',
+    storyTitle: 'ትራንስፖርት፣ ሰነድና ጉምሩክ በአንድ ቦታ',
+    storyText: 'ጭነት ማንቀሳቀስ ከተሽከርካሪ በላይ ነው። በትራንስፖርት፣ በሰነዶችና በጉምሩክ ከእርስዎ ጋር እንሠራለን፤ በእያንዳንዱ ደረጃ ምን እየሆነ እንዳለ ያውቃሉ።',
+    storyLink: 'ስለ እኛ ያንብቡ',
     map: { label: 'ከአዲስ አበባ የሚነሳ የጭነት መስመር ሥዕል', hub: 'አዲስ አበባ', sea: 'የባህር ወደብ', dry: 'ደረቅ ወደብ', air: 'የአየር ጭነት', road: 'የየብስ' },
     servicesTitle: 'አገልግሎቶቻችን',
     services: [
@@ -112,6 +118,15 @@ function home(c) {
       <h2>${c.servicesTitle}</h2>
       <div class="cards">
 ${cards}
+      </div>
+    </section>
+
+    <section class="container story">
+      <div class="story-photos"><div class="ph ph-1"></div><div class="ph ph-2"></div></div>
+      <div class="story-text">
+        <h2>${c.storyTitle}</h2>
+        <p>${c.storyText}</p>
+        <a class="btn btn-quote" href="about.html">${c.storyLink}</a>
       </div>
     </section>
 
