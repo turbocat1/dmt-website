@@ -1,0 +1,49 @@
+/* About page extras: loaded after services.css */
+.story-text p:first-of-type { margin-top: 0; }
+.story-text p { margin-bottom: 1rem; }
+
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--forest); color: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.fact { padding: 1.6rem 1.4rem; border-right: 1px solid rgba(255, 255, 255, 0.14); }
+.fact:last-child { border-right: 0; }
+.fact strong { display: block; font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.15; color: #ffe3bd; }
+html[lang="am"] .fact strong { font-family: 'Noto Serif Ethiopic', Georgia, serif; }
+.fact span { display: block; margin-top: 0.4rem; font-size: 0.92rem; color: #d9e6da; }
+
+.about-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
+.about-link { display: flex; flex-direction: column; text-decoration: none; background: #fff; border: 1px solid var(--line); border-bottom: 5px solid var(--clay); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--shadow); transition: transform 0.25s, box-shadow 0.25s; }
+.about-link:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(60, 38, 12, 0.16); }
+.about-link h3 { margin: 0 0 0.4rem; font-size: 1.2rem; color: var(--forest); }
+.about-link p { margin: 0 0 1rem; color: var(--muted); }
+.about-link span { margin-top: auto; font-weight: 800; color: var(--clay); }
+
+.mission { font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.9rem); line-height: 1.4; max-width: 28em; margin: 0; color: var(--forest); }
+html[lang="am"] .mission { font-family: 'Noto Serif Ethiopic', Georgia, serif; }
+h2.gap { margin-top: 3rem; }
+
+.values { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+.value { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+.value b { display: block; font-family: 'Fraunces', Georgia, serif; font-size: 1.1rem; letter-spacing: 0.12em; color: var(--clay); border-bottom: 2px solid var(--clay); width: 2.2rem; padding-bottom: 0.4rem; margin-bottom: 1rem; }
+.value h3 { margin: 0 0 0.5rem; font-size: 1.2rem; }
+.value p { margin: 0; color: var(--muted); }
+
+.auds { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
+.aud { background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--green); border-radius: var(--radius); padding: 1.3rem 1.4rem; box-shadow: var(--shadow); }
+.aud h3 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+.aud p { margin: 0; color: var(--muted); }
+
+.details { margin: 0; max-width: 760px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.detail { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: 0.95rem 1.4rem; border-bottom: 1px solid var(--line); }
+.detail:last-child { border-bottom: 0; }
+.detail dt { font-weight: 800; color: var(--clay); }
+.detail dd { margin: 0; font-weight: 600; }
+
+.cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
+.cta .btn-outline { padding: 0.95rem 1.8rem; font-size: 1.02rem; }
+
+@media (max-width: 899px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+  .fact:nth-child(2) { border-right: 0; }
+  .fact:nth-child(-n+2) { border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+  .detail { grid-template-columns: 1fr; gap: 0.1rem; }
+  .cta-actions .btn { width: 100%; max-width: 360px; }
+}

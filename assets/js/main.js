@@ -16,7 +16,7 @@ onScroll();
 
 // Scroll animations
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const sel = 'main h2, .card, .service-block, .svc, .mode, .docs li, .faq details, .who li, .prose > p, .page-head .container > *, .cta .container > *';
+const sel = 'main h2, .card, .service-block, .svc, .mode, .docs li, .faq details, .fact, .about-link, .value, .aud, .detail, .who li, .prose > p, .page-head .container > *, .cta .container > *';
 const items = [...document.querySelectorAll(sel)].filter(el => !(el.matches('h2') && el.closest('.service-block, .svc')));
 items.forEach(el => {
   el.classList.add('reveal');
