@@ -117,3 +117,21 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 0 1.5rem; }
 .prose { max-width: 760px; }
 .prose p { font-size: 1.05rem; }
 .prose h2 { margin-top: 2rem; }
+
+/* Inner pages */
+.page-head { background: var(--bg-soft); padding: 2.5rem 0; border-bottom: 1px solid #e6e3dc; }
+.page-head h1 { margin: 0 0 0.5rem; }
+.page-head .lead { margin: 0; color: var(--muted); max-width: 60ch; font-size: 1.1rem; }
+
+.service-block { padding: 1.5rem 0; border-bottom: 1px solid #e6e3dc; }
+.service-block:last-child { border-bottom: 0; }
+.service-block h2 { margin-bottom: 0.4rem; color: var(--green-dark); }
+.service-block p { margin: 0 0 0.8rem; color: var(--muted); }
+
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.5rem 1.5rem; }
+.checklist li { padding-left: 1.6rem; position: relative; }
+.checklist li::before { content: "\2713"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+
+.prose { max-width: 760px; }
+.prose p { font-size: 1.05rem; }
+.prose h2 { margin-top: 2rem; }
