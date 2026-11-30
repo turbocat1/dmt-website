@@ -5,6 +5,7 @@ const T = {
     heroTitle: 'Freight forwarding and customs clearance in Ethiopia',
     heroText: 'We coordinate your imports and exports by sea, air and road, and handle the customs process for you.',
     heroQuote: 'Request a Quote',
+    facts: ['Sea, air and road', 'Customs and dry port clearance', 'Addis Ababa, Ethiopia'],
     heroContact: 'Contact Us',
     since: 'Based in Addis Ababa since 2013',
     servicesTitle: 'Our Services',
@@ -31,8 +32,9 @@ const T = {
     heroTitle: 'በኢትዮጵያ የጭነት ማስተላለፍና የጉምሩክ ማስፈጸሚያ አገልግሎት',
     heroText: 'የገቢና ወጪ ጭነቶችዎን በባህር፣ በአየርና በየብስ እናስተባብራለን፤ የጉምሩክ ሂደቱንም እናስፈጽማለን።',
     heroQuote: 'የዋጋ ጥያቄ ያቅርቡ',
+    facts: ['በባህር፣ በአየርና በየብስ', 'የጉምሩክና የደረቅ ወደብ ማስፈጸሚያ', 'አዲስ አበባ፣ ኢትዮጵያ'],
     heroContact: 'ያግኙን',
-    since: 'ከ2005 ዓ.ም. ጀምሮ በአዲስ አበባ',
+    since: 'በአዲስ አበባ የሚገኝ ድርጅት',
     servicesTitle: 'አገልግሎቶቻችን',
     services: [
       ['የጭነት ማስተላለፍ', 'የገቢና ወጪ ዕቃዎችን በባህር፣ በአየርና በየብስ ማስተባበር።'],
@@ -64,6 +66,7 @@ function home(c) {
         <p class="eyebrow">${c.since}</p>
         <h1>${c.heroTitle}</h1>
         <p class="lead">${c.heroText}</p>
+        <ul class="hero-facts">${c.facts.map(f => `<li>${f}</li>`).join("")}</ul>
         <div class="hero-actions">
           <a class="btn btn-quote" href="quote.html">${c.heroQuote}</a>
           <a class="btn btn-outline" href="contact.html">${c.heroContact}</a>

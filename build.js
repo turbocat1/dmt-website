@@ -41,7 +41,7 @@ function layout(t, file, body) {
   <title>${t.nav[file]} | ${t.company}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="${t.root}assets/css/style.css">
 </head>
 <body>
@@ -74,6 +74,11 @@ ${body}
     </div>
     <div class="container footer-bottom">&copy; ${new Date().getFullYear()} ${t.company}. ${t.rights}</div>
   </footer>
+
+  <div class="mobile-bar">
+    <a class="mb-call" href="tel:${PHONE_LINK}">${t.call}</a>
+    <a class="mb-quote" href="quote.html">${t.nav.quote}</a>
+  </div>
 
   <script src="${t.root}assets/js/main.js"></script>
 </body>
