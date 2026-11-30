@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/warm.css">
   <link rel="stylesheet" href="assets/css/anim.css">
+  <link rel="stylesheet" href="assets/css/services.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -37,45 +38,103 @@
         <p class="lead">From transport to customs and storage, we handle the steps of moving goods into and out of Ethiopia.</p>
       </div>
     </section>
-    <section class="container section">
-      <article class="service-block">
-        <h2>Freight Forwarding</h2>
-        <p>We coordinate transport for imported and exported goods.</p>
-        <ul class="checklist">
-          <li>Sea freight</li>
-          <li>Air freight</li>
-          <li>Road transport</li>
-          <li>Multi-modal shipments</li>
-        </ul>
+
+    <nav class="container jump" aria-label="Choose a service"><a href="#freight">Freight Forwarding</a><a href="#customs">Customs Clearance</a><a href="#incentives">Export Incentives and Duty-Free</a><a href="#warehouse">Warehousing and Consultation</a></nav>
+
+    <section class="container svc-list">
+      <article class="svc" id="freight">
+        <div class="svc-img svc-img-1"></div>
+        <div class="svc-body">
+          <h2>Freight Forwarding</h2>
+          <p>We coordinate transport for imported and exported goods, so you deal with one team instead of many carriers.</p>
+          <ul class="checklist">
+            <li>Sea freight</li>
+            <li>Air freight</li>
+            <li>Road transport</li>
+            <li>Multi-modal shipments</li>
+          </ul>
+          <a class="btn btn-quote" href="quote.html?service=freight">Request a quote for this service</a>
+        </div>
       </article>
-      <article class="service-block">
-        <h2>Customs Clearance</h2>
-        <p>We handle customs procedures so your cargo keeps moving.</p>
-        <ul class="checklist">
-          <li>Sea customs clearance</li>
-          <li>Air customs clearance</li>
-          <li>Dry port clearance</li>
-          <li>Customs documentation</li>
-        </ul>
+      <article class="svc" id="customs">
+        <div class="svc-img svc-img-2"></div>
+        <div class="svc-body">
+          <h2>Customs Clearance</h2>
+          <p>We handle customs procedures so your cargo keeps moving.</p>
+          <ul class="checklist">
+            <li>Sea customs clearance</li>
+            <li>Air customs clearance</li>
+            <li>Dry port clearance</li>
+            <li>Customs documentation</li>
+          </ul>
+          <a class="btn btn-quote" href="quote.html?service=customs">Request a quote for this service</a>
+        </div>
       </article>
-      <article class="service-block">
-        <h2>Export Incentives and Duty-Free</h2>
-        <p>We process and follow up on government incentive schemes.</p>
-        <ul class="checklist">
-          <li>Export duty incentive schemes</li>
-          <li>Duty-free privileges</li>
-        </ul>
+      <article class="svc" id="incentives">
+        <div class="svc-img svc-img-3"></div>
+        <div class="svc-body">
+          <h2>Export Incentives and Duty-Free</h2>
+          <p>We process and follow up on government incentive schemes.</p>
+          <ul class="checklist">
+            <li>Export duty incentive schemes</li>
+            <li>Duty-free privileges</li>
+          </ul>
+          <a class="btn btn-quote" href="quote.html?service=incentives">Request a quote for this service</a>
+        </div>
       </article>
-      <article class="service-block">
-        <h2>Warehousing and Consultation</h2>
-        <p>Storage and advice for your supply chain.</p>
-        <ul class="checklist">
-          <li>Storage solutions</li>
-          <li>End-to-end supply chain management</li>
-          <li>Import-export logistics advice</li>
-        </ul>
+      <article class="svc" id="warehouse">
+        <div class="svc-img svc-img-4"></div>
+        <div class="svc-body">
+          <h2>Warehousing and Consultation</h2>
+          <p>Storage and advice for your supply chain.</p>
+          <ul class="checklist">
+            <li>Storage solutions</li>
+            <li>End-to-end supply chain management</li>
+            <li>Import-export logistics advice</li>
+          </ul>
+          <a class="btn btn-quote" href="quote.html?service=warehouse">Request a quote for this service</a>
+        </div>
       </article>
     </section>
+
+    <section class="band">
+      <div class="container section">
+        <h2>Choosing how to ship</h2>
+        <p class="sec-intro">Every shipment is different. This is a general guide.</p>
+        <div class="modes">
+        <div class="mode"><h3>Sea</h3><p>Large or heavy cargo where cost matters more than speed.</p></div>
+        <div class="mode"><h3>Air</h3><p>Urgent, high-value or time-sensitive goods.</p></div>
+        <div class="mode"><h3>Road</h3><p>Regional moves and delivery to your door.</p></div>
+        <div class="mode"><h3>Multi-modal</h3><p>Combining transport modes, with clearance at a dry port.</p></div>
+        </div>
+        <p class="note">Not sure which fits? Tell us about your cargo and we will suggest an option.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>What we usually need from you</h2>
+      <ul class="checklist docs">
+        <li>Commercial invoice</li>
+        <li>Packing list</li>
+        <li>Bill of lading or air waybill</li>
+        <li>Certificate of origin (when required)</li>
+        <li>Import or export permits (when required)</li>
+        <li>Business license and tax registration details</li>
+      </ul>
+      <p class="note">This is a general list. The exact documents depend on your cargo and on whether you are importing or exporting. We confirm what is needed when you send your inquiry.</p>
+    </section>
+
+    <section class="band">
+      <div class="container section faq">
+        <h2>Frequently asked questions</h2>
+        <details><summary>How do I get a quote?</summary><p>Use the Request a Quote form and tell us what you are shipping, where from and where to. We will reply with a quote.</p></details>
+        <details><summary>Do you handle both imports and exports?</summary><p>Yes. We manage domestic and international import and export operations.</p></details>
+        <details><summary>Can you store my cargo?</summary><p>Yes, we offer storage solutions. Tell us what you need to store and for how long.</p></details>
+        <details><summary>How long will my shipment take?</summary><p>It depends on the route, the transport mode and the customs process. We give an estimate with your quote.</p></details>
+        <details><summary>Can you help with export incentives and duty-free privileges?</summary><p>Yes. We process and follow up on export duty incentive schemes and duty-free privileges. Eligibility depends on the rules that apply to you.</p></details>
+      </div>
+    </section>
+
     <section class="cta">
       <div class="container">
         <h2>Ready to move your cargo?</h2>

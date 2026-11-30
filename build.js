@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const content = require('./content-pages.js');
+const content = require('./content-services.js');
 const FILES = ['index', 'about', 'services', 'quote', 'contact'];
 
 const L = {
@@ -45,6 +45,7 @@ function layout(t, file, body) {
   <link rel="stylesheet" href="${t.root}assets/css/style.css">
   <link rel="stylesheet" href="${t.root}assets/css/warm.css">
   <link rel="stylesheet" href="${t.root}assets/css/anim.css">
+  <link rel="stylesheet" href="${t.root}assets/css/services.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
