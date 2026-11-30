@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="../assets/css/anim.css">
   <link rel="stylesheet" href="../assets/css/services.css">
   <link rel="stylesheet" href="../assets/css/about.css">
+  <link rel="stylesheet" href="../assets/css/quote.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,9 +34,87 @@
   </header>
 
   <main>
-    <section class="container section">
-      <h1>የዋጋ ጥያቄ</h1>
-      <p>ይህ ገጽ ጊዜያዊ ነው። ይዘቱ በቀጣይ ደረጃዎች ይጨመራል።</p>
+    <section class="page-head">
+      <div class="container">
+        <h1>የዋጋ ጥያቄ</h1>
+        <p class="lead">ስለ ጭነትዎ ይንገሩን፤ በዋጋ እንመልስልዎታለን።</p>
+      </div>
+    </section>
+
+    <section class="container quote-wrap">
+      <div class="quote-card">
+        <form id="quote-form" action="https://formspree.io/f/REPLACE_ME" method="POST" novalidate
+              data-sending="በመላክ ላይ..." data-submit="ጥያቄ ላክ" data-need="ምላሽ እንድንሰጥ እባክዎ ስልክ ቁጥር ወይም ኢሜይል ያስገቡ።"
+              data-notconnected="ይህ ቅጽ ገና አልተገናኘም። የድረ ገጹ ባለቤት የFormspree አድራሻውን መጨመር አለበት።" data-failed="ይቅርታ፣ ጥያቄዎ አልተላከም። እባክዎ እንደገና ይሞክሩ ወይም ይደውሉልን።">
+          <input type="hidden" name="_subject" value="New quote request - DMT website">
+          <input type="hidden" name="site_language" value="am">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <fieldset>
+            <legend>ስለ እርስዎ</legend>
+            <div class="grid2">
+              <div class="field"><label for="f-name">ሙሉ ስም</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+              <div class="field"><label for="f-company">የድርጅት ስም <small>(አማራጭ)</small></label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+              <div class="field"><label for="f-phone">ስልክ</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+              <div class="field"><label for="f-email">ኢሜይል</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+            </div>
+            <p class="hint">ምላሽ እንድንሰጥ እባክዎ ስልክ ቁጥር ወይም ኢሜይል ያስገቡ።</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>ስለ ጭነትዎ</legend>
+            <div class="field"><label for="f-service">አገልግሎት</label>
+              <select id="f-service" name="service" required><option value="">አገልግሎት ይምረጡ</option><option value="Freight Forwarding" data-id="freight">የጭነት ማስተላለፍ</option><option value="Customs Clearance" data-id="customs">የጉምሩክ ማስፈጸሚያ</option><option value="Export Incentives and Duty-Free" data-id="incentives">የወጪ ንግድ ማበረታቻና ከቀረጥ ነፃ መብት</option><option value="Warehousing and Consultation" data-id="warehouse">መጋዘንና ምክር</option><option value="Other / not sure" data-id="other">ሌላ / እርግጠኛ አይደለሁም</option></select></div>
+            <div class="field"><span class="lbl">አቅጣጫ <small>(አማራጭ)</small></span><div class="chips"><label class="chip"><input type="radio" name="direction" value="Import"><span>ገቢ</span></label><label class="chip"><input type="radio" name="direction" value="Export"><span>ወጪ</span></label><label class="chip"><input type="radio" name="direction" value="Domestic"><span>በኢትዮጵያ ውስጥ</span></label><label class="chip"><input type="radio" name="direction" value="Not sure"><span>እርግጠኛ አይደለሁም</span></label></div></div>
+            <div class="field"><span class="lbl">የማጓጓዣ ዘዴ <small>(አማራጭ)</small></span><div class="chips"><label class="chip"><input type="radio" name="transport_mode" value="Sea"><span>ባህር</span></label><label class="chip"><input type="radio" name="transport_mode" value="Air"><span>አየር</span></label><label class="chip"><input type="radio" name="transport_mode" value="Road"><span>የብስ</span></label><label class="chip"><input type="radio" name="transport_mode" value="Multi-modal"><span>ብዙ ዘዴዎች</span></label><label class="chip"><input type="radio" name="transport_mode" value="Not sure"><span>እርግጠኛ አይደለሁም</span></label></div></div>
+            <div class="grid2">
+              <div class="field"><label for="f-from">ከየት (መነሻ) <small>(አማራጭ)</small></label><input id="f-from" name="origin" type="text" placeholder="ከተማና አገር"></div>
+              <div class="field"><label for="f-to">ወዴት (መድረሻ) <small>(አማራጭ)</small></label><input id="f-to" name="destination" type="text" placeholder="ከተማና አገር"></div>
+            </div>
+            <div class="field"><label for="f-cargo">ምን እየላኩ ነው?</label><textarea id="f-cargo" name="cargo" rows="3" placeholder="የዕቃው ዓይነት፣ ብዛት፣ አጠቃቀል" required></textarea></div>
+            <div class="grid2">
+              <div class="field"><label for="f-size">ግምታዊ ክብደት ወይም መጠን <small>(አማራጭ)</small></label><input id="f-size" name="weight_or_volume" type="text" placeholder="ለምሳሌ 2 ቶን፣ ወይም 1 የ40 ጫማ ኮንቴነር"></div>
+              <div class="field"><label for="f-ready">ጭነቱ የሚዘጋጅበት ቀን <small>(አማራጭ)</small></label><input id="f-ready" name="ready_date" type="date"></div>
+            </div>
+            <div class="field"><label for="f-notes">ሌላ ልናውቀው የሚገባ ነገር አለ? <small>(አማራጭ)</small></label><textarea id="f-notes" name="notes" rows="3" placeholder="ልዩ አያያዝ፣ የጊዜ ገደብ፣ ጥያቄዎች"></textarea></div>
+          </fieldset>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <button class="btn btn-quote submit" type="submit">ጥያቄ ላክ</button>
+          <p class="privacy">መረጃዎን ለጥያቄዎ ምላሽ ለመስጠት ብቻ እንጠቀማለን።</p>
+        </form>
+
+        <div class="quote-ok" id="quote-ok" hidden>
+          <div class="ok-mark">&#10003;</div>
+          <h2>አመሰግናለን፣ ጥያቄዎ ተልኳል</h2>
+          <p>መረጃዎን ተቀብለናል፤ ስለ ዋጋ ጥያቄዎ እናገኝዎታለን።</p>
+          <a class="btn btn-quote" href="index.html">ወደ መነሻ ተመለስ</a>
+        </div>
+      </div>
+
+      <aside class="qside">
+        <div class="side-card dark">
+          <h3>ቀጥሎ ምን ይሆናል</h3>
+          <ol class="next">
+          <li>ጥያቄዎን እንመረምራለን።</li>
+          <li>ተጨማሪ መረጃ ካስፈለገ እናገኝዎታለን።</li>
+          <li>ዋጋ እንልክልዎታለን።</li>
+          </ol>
+        </div>
+        <div class="side-card">
+          <h3>ዋጋው ፈጥኖ እንዲደርስ ያዘጋጁት</h3>
+          <ul class="checklist one">
+          <li>የዕቃው ዓይነት</li>
+          <li>ብዛት፣ ክብደት ወይም መጠን</li>
+          <li>መነሻና መድረሻ</li>
+          <li>ጭነቱ የሚዘጋጅበት ቀን</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>መደወል ይመርጣሉ?</h3>
+          <a class="btn btn-outline-dark" href="tel:+251000000000">ይደውሉ: +251 000 000 000</a>
+        </div>
+      </aside>
     </section>
   </main>
 

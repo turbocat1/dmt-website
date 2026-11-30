@@ -38,3 +38,59 @@ if (reduce || !('IntersectionObserver' in window)) {
   }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
   targets.forEach(el => io.observe(el));
 }
+
+// ---------- Quote form ----------
+(function () {
+  const form = document.getElementById('quote-form');
+  if (!form) return;
+  const status = document.getElementById('form-status');
+  const ok = document.getElementById('quote-ok');
+  const btn = form.querySelector('.submit');
+  const select = document.getElementById('f-service');
+
+  // Pre-select the service from ?service=freight etc.
+  const wanted = new URLSearchParams(location.search).get('service');
+  if (wanted && select) {
+    const opt = [...select.options].find(o => o.dataset.id === wanted);
+    if (opt) select.value = opt.value;
+  }
+
+  form.addEventListener('input', e => e.target.classList.remove('invalid'));
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    status.textContent = '';
+    form.querySelectorAll('.invalid').forEach(el => el.classList.remove('invalid'));
+
+    // Required fields
+    const missing = ['f-name', 'f-service', 'f-cargo'].map(id => document.getElementById(id)).filter(el => !el.value.trim());
+    const phone = document.getElementById('f-phone');
+    const email = document.getElementById('f-email');
+    const noContact = !phone.value.trim() && !email.value.trim();
+    if (missing.length || noContact) {
+      missing.forEach(el => el.classList.add('invalid'));
+      if (noContact) { phone.classList.add('invalid'); email.classList.add('invalid'); status.textContent = form.dataset.need; }
+      (missing[0] || phone).focus();
+      return;
+    }
+    if (email.value.trim() && !email.checkValidity()) { email.classList.add('invalid'); email.focus(); return; }
+
+    // Not connected yet
+    if (form.action.includes('REPLACE_ME')) { status.textContent = form.dataset.notconnected; return; }
+
+    btn.disabled = true;
+    btn.textContent = form.dataset.sending;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (res.ok) {
+        form.hidden = true;
+        ok.hidden = false;
+        ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else { throw new Error('bad response'); }
+    } catch (err) {
+      status.textContent = form.dataset.failed;
+      btn.disabled = false;
+      btn.textContent = form.dataset.submit;
+    }
+  });
+})();
