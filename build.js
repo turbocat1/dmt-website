@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const content = require('./content.js');
+const content = require('./content-pages.js');
 const FILES = ['index', 'about', 'services', 'quote', 'contact'];
 
 const L = {
