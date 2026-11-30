@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <header class="site-header">
@@ -29,25 +30,50 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Based in Addis Ababa since 2013</p>
-        <h1>Freight forwarding and customs clearance in Ethiopia</h1>
-        <p class="lead">We coordinate your imports and exports by sea, air and road, and handle the customs process for you.</p>
-        <ul class="hero-facts"><li>Sea, air and road</li><li>Customs and dry port clearance</li><li>Addis Ababa, Ethiopia</li></ul>
-        <div class="hero-actions">
-          <a class="btn btn-quote" href="quote.html">Request a Quote</a>
-          <a class="btn btn-outline" href="contact.html">Contact Us</a>
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Based in Addis Ababa since 2013</p>
+          <h1>Freight forwarding and customs clearance in Ethiopia</h1>
+          <p class="lead">We coordinate your imports and exports by sea, air and road, and handle the customs process for you.</p>
+          <ul class="hero-facts"><li>Sea, air and road</li><li>Customs and dry port clearance</li><li>Addis Ababa, Ethiopia</li></ul>
+          <div class="hero-actions">
+            <a class="btn btn-quote" href="quote.html">Request a Quote</a>
+            <a class="btn btn-outline" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="route-card">
+        <svg class="route-map" viewBox="0 0 480 360" role="img" aria-label="Route diagram from Addis Ababa">
+          <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="rgba(255,255,255,0.16)"/></pattern></defs>
+          <rect width="480" height="360" rx="16" fill="url(#dots)"/>
+          <path id="r-sea" class="route" d="M240 190 C295 178 360 150 410 105"/>
+          <path id="r-dry" class="route" d="M240 190 C270 215 300 235 335 262"/>
+          <path id="r-air" class="route" d="M240 190 C185 178 150 130 120 85"/>
+          <path id="r-road" class="route" d="M240 190 C200 220 150 245 95 275"/>
+          <circle class="node" cx="410" cy="105" r="7"/><text x="410" y="84">Sea port</text>
+          <circle class="node" cx="335" cy="262" r="7"/><text x="335" y="291">Dry port</text>
+          <circle class="node" cx="120" cy="85" r="7"/><text x="120" y="64">Air cargo</text>
+          <circle class="node" cx="95" cy="275" r="7"/><text x="95" y="304">Road</text>
+          <circle cx="240" cy="190" r="10" fill="none" stroke="#7bdc96" stroke-width="2"><animate attributeName="r" values="10;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.4s" repeatCount="indefinite"/></circle>
+          <circle cx="240" cy="190" r="10" fill="#fff"/>
+          <text class="hub" x="240" y="160">Addis Ababa</text>
+          <circle r="5" fill="#fff"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#r-sea"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3s" begin="0.8s" repeatCount="indefinite"><mpath href="#r-dry"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#r-air"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#r-road"/></animateMotion></circle>
+        </svg>
         </div>
       </div>
+      <svg class="truck" viewBox="0 0 64 28" width="64" height="28" aria-hidden="true"><rect x="0" y="2" width="38" height="18" rx="2" fill="#fff"/><path d="M40 8h12l8 8v4H40z" fill="#7bdc96"/><circle cx="12" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/><circle cx="48" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/></svg>
     </section>
 
     <section class="container section">
       <h2>Our Services</h2>
       <div class="cards">
-        <article class="card"><h3>Freight Forwarding</h3><p>Coordinating sea, air and road transport for imported and exported goods.</p></article>
-        <article class="card"><h3>Customs Clearance</h3><p>Sea and air customs procedures, including dry port clearance for multi-modal shipments.</p></article>
-        <article class="card"><h3>Export Incentives and Duty-Free</h3><p>Processing and following up on export duty incentive schemes and duty-free privileges.</p></article>
-        <article class="card"><h3>Warehousing and Consultation</h3><p>Storage solutions, supply chain management and import-export advice.</p></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>Freight Forwarding</h3><p>Coordinating sea, air and road transport for imported and exported goods.</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>Customs Clearance</h3><p>Sea and air customs procedures, including dry port clearance for multi-modal shipments.</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>Export Incentives and Duty-Free</h3><p>Processing and following up on export duty incentive schemes and duty-free privileges.</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>Warehousing and Consultation</h3><p>Storage solutions, supply chain management and import-export advice.</p></div></article>
       </div>
     </section>
 

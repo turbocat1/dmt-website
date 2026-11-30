@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <header class="site-header">
@@ -29,25 +30,50 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow">በአዲስ አበባ የሚገኝ ድርጅት</p>
-        <h1>በኢትዮጵያ የጭነት ማስተላለፍና የጉምሩክ ማስፈጸሚያ አገልግሎት</h1>
-        <p class="lead">የገቢና ወጪ ጭነቶችዎን በባህር፣ በአየርና በየብስ እናስተባብራለን፤ የጉምሩክ ሂደቱንም እናስፈጽማለን።</p>
-        <ul class="hero-facts"><li>በባህር፣ በአየርና በየብስ</li><li>የጉምሩክና የደረቅ ወደብ ማስፈጸሚያ</li><li>አዲስ አበባ፣ ኢትዮጵያ</li></ul>
-        <div class="hero-actions">
-          <a class="btn btn-quote" href="quote.html">የዋጋ ጥያቄ ያቅርቡ</a>
-          <a class="btn btn-outline" href="contact.html">ያግኙን</a>
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">በአዲስ አበባ የሚገኝ ድርጅት</p>
+          <h1>በኢትዮጵያ የጭነት ማስተላለፍና የጉምሩክ ማስፈጸሚያ አገልግሎት</h1>
+          <p class="lead">የገቢና ወጪ ጭነቶችዎን በባህር፣ በአየርና በየብስ እናስተባብራለን፤ የጉምሩክ ሂደቱንም እናስፈጽማለን።</p>
+          <ul class="hero-facts"><li>በባህር፣ በአየርና በየብስ</li><li>የጉምሩክና የደረቅ ወደብ ማስፈጸሚያ</li><li>አዲስ አበባ፣ ኢትዮጵያ</li></ul>
+          <div class="hero-actions">
+            <a class="btn btn-quote" href="quote.html">የዋጋ ጥያቄ ያቅርቡ</a>
+            <a class="btn btn-outline" href="contact.html">ያግኙን</a>
+          </div>
+        </div>
+        <div class="route-card">
+        <svg class="route-map" viewBox="0 0 480 360" role="img" aria-label="ከአዲስ አበባ የሚነሳ የጭነት መስመር ሥዕል">
+          <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="rgba(255,255,255,0.16)"/></pattern></defs>
+          <rect width="480" height="360" rx="16" fill="url(#dots)"/>
+          <path id="r-sea" class="route" d="M240 190 C295 178 360 150 410 105"/>
+          <path id="r-dry" class="route" d="M240 190 C270 215 300 235 335 262"/>
+          <path id="r-air" class="route" d="M240 190 C185 178 150 130 120 85"/>
+          <path id="r-road" class="route" d="M240 190 C200 220 150 245 95 275"/>
+          <circle class="node" cx="410" cy="105" r="7"/><text x="410" y="84">የባህር ወደብ</text>
+          <circle class="node" cx="335" cy="262" r="7"/><text x="335" y="291">ደረቅ ወደብ</text>
+          <circle class="node" cx="120" cy="85" r="7"/><text x="120" y="64">የአየር ጭነት</text>
+          <circle class="node" cx="95" cy="275" r="7"/><text x="95" y="304">የየብስ</text>
+          <circle cx="240" cy="190" r="10" fill="none" stroke="#7bdc96" stroke-width="2"><animate attributeName="r" values="10;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.4s" repeatCount="indefinite"/></circle>
+          <circle cx="240" cy="190" r="10" fill="#fff"/>
+          <text class="hub" x="240" y="160">አዲስ አበባ</text>
+          <circle r="5" fill="#fff"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#r-sea"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3s" begin="0.8s" repeatCount="indefinite"><mpath href="#r-dry"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#r-air"/></animateMotion></circle>
+          <circle r="5" fill="#fff"><animateMotion dur="3.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#r-road"/></animateMotion></circle>
+        </svg>
         </div>
       </div>
+      <svg class="truck" viewBox="0 0 64 28" width="64" height="28" aria-hidden="true"><rect x="0" y="2" width="38" height="18" rx="2" fill="#fff"/><path d="M40 8h12l8 8v4H40z" fill="#7bdc96"/><circle cx="12" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/><circle cx="48" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/></svg>
     </section>
 
     <section class="container section">
       <h2>አገልግሎቶቻችን</h2>
       <div class="cards">
-        <article class="card"><h3>የጭነት ማስተላለፍ</h3><p>የገቢና ወጪ ዕቃዎችን በባህር፣ በአየርና በየብስ ማስተባበር።</p></article>
-        <article class="card"><h3>የጉምሩክ ማስፈጸሚያ</h3><p>የባህርና የአየር ጉምሩክ ሂደቶች፣ የደረቅ ወደብ ማስፈጸሚያን ጨምሮ።</p></article>
-        <article class="card"><h3>የወጪ ንግድ ማበረታቻና ከቀረጥ ነፃ መብት</h3><p>የወጪ ንግድ ቀረጥ ማበረታቻዎችንና ከቀረጥ ነፃ መብቶችን ማስፈጸምና መከታተል።</p></article>
-        <article class="card"><h3>መጋዘንና ምክር</h3><p>የማከማቻ አገልግሎት፣ የአቅርቦት ሰንሰለት አስተዳደርና የገቢ-ወጪ ንግድ ምክር።</p></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>የጭነት ማስተላለፍ</h3><p>የገቢና ወጪ ዕቃዎችን በባህር፣ በአየርና በየብስ ማስተባበር።</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>የጉምሩክ ማስፈጸሚያ</h3><p>የባህርና የአየር ጉምሩክ ሂደቶች፣ የደረቅ ወደብ ማስፈጸሚያን ጨምሮ።</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>የወጪ ንግድ ማበረታቻና ከቀረጥ ነፃ መብት</h3><p>የወጪ ንግድ ቀረጥ ማበረታቻዎችንና ከቀረጥ ነፃ መብቶችን ማስፈጸምና መከታተል።</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><h3>መጋዘንና ምክር</h3><p>የማከማቻ አገልግሎት፣ የአቅርቦት ሰንሰለት አስተዳደርና የገቢ-ወጪ ንግድ ምክር።</p></div></article>
       </div>
     </section>
 
