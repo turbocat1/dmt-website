@@ -69,3 +69,33 @@ h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
   .main-nav.open { display: block; }
   .main-nav ul { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
 }
+
+/* Home page */
+h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 0 1.5rem; }
+
+.hero { background: linear-gradient(135deg, var(--green-dark), var(--green)); color: #fff; padding: 4rem 0; }
+.hero h1 { color: #fff; max-width: 18ch; margin: 0.5rem 0 1rem; }
+.hero .lead { font-size: 1.15rem; max-width: 55ch; margin: 0 0 1.75rem; color: #eaf6ec; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; margin: 0; color: #cfeed6; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.hero .btn-quote { padding: 0.8rem 1.4rem; }
+.btn-outline { border: 2px solid #fff; color: #fff; padding: 0.7rem 1.3rem; }
+.btn-outline:hover { background: #fff; color: var(--green-dark); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
+.card { background: #fff; border: 1px solid #e6e3dc; border-top: 4px solid var(--green); border-radius: var(--radius); padding: 1.25rem; }
+.card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.card p { margin: 0; color: var(--muted); }
+
+.band { background: var(--bg-soft); }
+.steps { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1.25rem; margin: 0; padding: 0; }
+.steps li { counter-increment: step; display: flex; flex-direction: column; gap: 0.3rem; }
+.steps li::before { content: counter(step); width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--green); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps span { color: var(--muted); font-size: 0.95rem; }
+
+.who { list-style: none; display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0; padding: 0; }
+.who li { background: var(--bg-soft); border-radius: 999px; padding: 0.5rem 1.1rem; font-weight: 600; }
+
+.cta { background: var(--bg-soft); text-align: center; padding: 3rem 0; margin-top: 2rem; }
+.cta h2 { margin-bottom: 0.5rem; }
+.cta p { margin: 0 0 1.25rem; color: var(--muted); }

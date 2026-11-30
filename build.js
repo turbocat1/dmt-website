@@ -1,5 +1,6 @@
 const fs = require('fs');
 
+const content = require('./content.js');
 const FILES = ['index', 'about', 'services', 'quote', 'contact'];
 
 const L = {
@@ -83,7 +84,7 @@ ${body}
 for (const key of Object.keys(L)) {
   const t = L[key];
   for (const file of FILES) {
-    const body = `    <section class="container section">
+    const body = (content[key] && content[key][file]) || `    <section class="container section">
       <h1>${t.nav[file]}</h1>
       <p>${t.placeholder}</p>
     </section>`;
