@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/warm.css">
+  <link rel="stylesheet" href="assets/css/anim.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -44,28 +45,46 @@
           </div>
         </div>
         <div class="route-card">
-        <svg class="route-map" viewBox="0 0 480 360" role="img" aria-label="Route diagram from Addis Ababa">
-          <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="rgba(255,255,255,0.16)"/></pattern></defs>
-          <rect width="480" height="360" rx="16" fill="url(#dots)"/>
-          <path id="r-sea" class="route" d="M240 190 C295 178 360 150 410 105"/>
-          <path id="r-dry" class="route" d="M240 190 C270 215 300 235 335 262"/>
-          <path id="r-air" class="route" d="M240 190 C185 178 150 130 120 85"/>
-          <path id="r-road" class="route" d="M240 190 C200 220 150 245 95 275"/>
-          <circle class="node" cx="410" cy="105" r="7"/><text x="410" y="84">Sea port</text>
-          <circle class="node" cx="335" cy="262" r="7"/><text x="335" y="291">Dry port</text>
-          <circle class="node" cx="120" cy="85" r="7"/><text x="120" y="64">Air cargo</text>
-          <circle class="node" cx="95" cy="275" r="7"/><text x="95" y="304">Road</text>
-          <circle cx="240" cy="190" r="10" fill="none" stroke="#7bdc96" stroke-width="2"><animate attributeName="r" values="10;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.4s" repeatCount="indefinite"/></circle>
-          <circle cx="240" cy="190" r="10" fill="#fff"/>
-          <text class="hub" x="240" y="160">Addis Ababa</text>
-          <circle r="5" fill="#fff"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#r-sea"/></animateMotion></circle>
-          <circle r="5" fill="#fff"><animateMotion dur="3s" begin="0.8s" repeatCount="indefinite"><mpath href="#r-dry"/></animateMotion></circle>
-          <circle r="5" fill="#fff"><animateMotion dur="3.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#r-air"/></animateMotion></circle>
-          <circle r="5" fill="#fff"><animateMotion dur="3.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#r-road"/></animateMotion></circle>
+        <svg class="journey" viewBox="0 0 360 308" role="img" aria-label="Route diagram from Addis Ababa">
+          <defs><clipPath id="jclip"><rect width="360" height="308" rx="22"/></clipPath></defs>
+          <rect width="360" height="308" rx="22" fill="#fffaf2" stroke="#eadbc4" stroke-width="2"/>
+          <g clip-path="url(#jclip)">
+            <path class="contour" d="M0 262 C60 232 120 272 190 247 S300 262 360 237"/>
+            <path class="contour" d="M0 286 C70 262 130 296 200 272 S310 286 360 262"/>
+            <path class="contour" d="M0 96 C50 80 110 100 170 84 S290 96 360 78"/>
+            <path class="contour" d="M0 40 C60 28 120 46 190 32 S300 42 360 28"/>
+          </g>
+          <rect x="150" y="-9" width="64" height="22" rx="2" fill="#c8643b" opacity="0.8" transform="rotate(-4 182 2)"/>
+          <circle cx="34" cy="38" r="6" fill="#c8643b"/>
+          <text class="hubtxt" x="48" y="44">Addis Ababa</text>
+          <path id="j-air" class="ln" d="M60 150 C120 60 220 30 300 50"/><path id="j-sea" class="ln" d="M60 150 C140 130 230 120 310 128"/><path id="j-dry" class="ln" d="M60 150 C140 190 220 210 290 215"/><path id="j-road" class="ln" d="M60 150 C100 225 150 256 215 262"/><circle cx="300" cy="50" r="5" fill="#17301a"/><circle cx="310" cy="128" r="5" fill="#17301a"/><circle cx="290" cy="215" r="5" fill="#17301a"/><circle cx="215" cy="262" r="5" fill="#17301a"/><circle cx="300" cy="50" r="6" fill="none" stroke="#c8643b" stroke-width="2" opacity="0"><animate attributeName="r" values="6;6;6;22" keyTimes="0;0.85;0.86;1" dur="5s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.85;0.86;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle><circle cx="310" cy="128" r="6" fill="none" stroke="#c8643b" stroke-width="2" opacity="0"><animate attributeName="r" values="6;6;6;22" keyTimes="0;0.85;0.86;1" dur="6s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.85;0.86;1" dur="6s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="290" cy="215" r="6" fill="none" stroke="#c8643b" stroke-width="2" opacity="0"><animate attributeName="r" values="6;6;6;22" keyTimes="0;0.85;0.86;1" dur="5.5s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.85;0.86;1" dur="5.5s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="215" cy="262" r="6" fill="none" stroke="#c8643b" stroke-width="2" opacity="0"><animate attributeName="r" values="6;6;6;22" keyTimes="0;0.85;0.86;1" dur="6.5s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.85;0.86;1" dur="6.5s" begin="1.8s" repeatCount="indefinite"/></circle><text class="lbl" x="300" y="28">Air cargo</text><text class="lbl" x="310" y="160">Sea port</text><text class="lbl" x="290" y="246">Dry port</text><text class="lbl" x="215" y="296">Road</text>
+          <circle cx="60" cy="150" r="9" fill="none" stroke="#c8643b" stroke-width="2"><animate attributeName="r" values="9;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" repeatCount="indefinite"/></circle>
+          <circle cx="60" cy="150" r="9" fill="#c8643b"/><circle cx="60" cy="150" r="3.5" fill="#fffaf2"/>
+          <g><circle r="15" fill="#fffaf2" stroke="#eadbc4" stroke-width="1.5"/><path d="M12 0 L-7 -8 L-4 0 L-7 8 Z" fill="#c8643b"/><animateMotion dur="5s" begin="0s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.85;1"><mpath href="#j-air"/></animateMotion></g><g><circle r="15" fill="#fffaf2" stroke="#eadbc4" stroke-width="1.5"/><path d="M-11 0 H11 L7 7 H-7 Z" fill="#17301a"/><rect x="-5" y="-7" width="8" height="7" fill="#c8643b"/><rect x="4" y="-5" width="4" height="5" fill="#17301a"/><animateMotion dur="6s" begin="0.6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.85;1"><mpath href="#j-sea"/></animateMotion></g><g><circle r="15" fill="#fffaf2" stroke="#eadbc4" stroke-width="1.5"/><rect x="-10" y="-7" width="20" height="14" rx="2" fill="#c8643b"/><path d="M-4 -7V7M2 -7V7" stroke="#fffaf2" stroke-width="1.4"/><animateMotion dur="5.5s" begin="1.2s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.85;1"><mpath href="#j-dry"/></animateMotion></g><g><circle r="15" fill="#fffaf2" stroke="#eadbc4" stroke-width="1.5"/><rect x="-11" y="-7" width="14" height="10" rx="1.5" fill="#c8643b"/><path d="M5 -3h5l3 4v2H5z" fill="#17301a"/><circle cx="-6" cy="5" r="2.4" fill="#17301a"/><circle cx="8" cy="5" r="2.4" fill="#17301a"/><animateMotion dur="6.5s" begin="1.8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.85;1"><mpath href="#j-road"/></animateMotion></g>
         </svg>
         </div>
       </div>
-      <svg class="truck" viewBox="0 0 64 28" width="64" height="28" aria-hidden="true"><rect x="0" y="2" width="38" height="18" rx="2" fill="#fff"/><path d="M40 8h12l8 8v4H40z" fill="#7bdc96"/><circle cx="12" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/><circle cx="48" cy="22" r="5" fill="#0b3318" stroke="#fff" stroke-width="2"/></svg>
+      <div class="sky" aria-hidden="true"><div class="plane"><div class="contrail"></div><svg viewBox="0 0 48 20" width="44" height="18"><path d="M46 10 L30 6 L22 0 L18 0 L22 7 L8 6 L4 2 L1 2 L4 9 L4 11 L1 18 L4 18 L8 14 L22 13 L18 20 L22 20 L30 14 Z" fill="#ffe3bd"/></svg></div></div>
+      <div class="scene" aria-hidden="true">
+        <svg class="layer far" width="100%" height="120" aria-hidden="true"><defs><pattern id="pf" width="800" height="120" patternUnits="userSpaceOnUse"><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-800 0" dur="48s" repeatCount="indefinite"/><path d="M0 80 C130 40 270 40 400 80 S670 120 800 80 V120 H0Z" fill="#5b3a20"/><path d="M180 58 V36" stroke="#5b3a20" stroke-width="3"/><ellipse cx="180" cy="34" rx="17" ry="5.5" fill="#5b3a20"/><ellipse cx="171" cy="38" rx="9" ry="3.5" fill="#5b3a20"/><path d="M640 114 V95.2" stroke="#5b3a20" stroke-width="2.4000000000000004"/><ellipse cx="640" cy="93.6" rx="13.600000000000001" ry="4.4" fill="#5b3a20"/><ellipse cx="632.8" cy="96.8" rx="7.2" ry="2.8000000000000003" fill="#5b3a20"/></pattern></defs><rect width="100%" height="120" fill="url(#pf)"/></svg>
+        <svg class="layer near" width="100%" height="120" aria-hidden="true"><defs><pattern id="pn" width="500" height="120" patternUnits="userSpaceOnUse"><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-500 0" dur="18s" repeatCount="indefinite"/><path d="M0 70 C90 40 160 40 250 70 S410 100 500 70 V120 H0Z" fill="#2e1f0e"/><path d="M330 100 V79.6" stroke="#2e1f0e" stroke-width="2.7"/><ellipse cx="330" cy="77.8" rx="15.3" ry="4.95" fill="#2e1f0e"/><ellipse cx="321.9" cy="81.4" rx="8.1" ry="3.15" fill="#2e1f0e"/></pattern></defs><rect width="100%" height="120" fill="url(#pn)"/></svg>
+        <div class="road"></div>
+        <svg class="rig" viewBox="0 0 160 62" aria-hidden="true">
+        <defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#ffe3bd" stop-opacity="0.55"/><stop offset="1" stop-color="#ffe3bd" stop-opacity="0"/></linearGradient></defs>
+        <polygon points="144,38 225,24 225,58" fill="url(#beam)"/>
+        <circle cy="56" r="3" fill="#d9c7a8" opacity="0"><animate attributeName="cx" values="4;-46" dur="1.2s" begin="0s" repeatCount="indefinite"/><animate attributeName="r" values="3;10" dur="1.2s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="1.2s" begin="0s" repeatCount="indefinite"/></circle><circle cy="56" r="3" fill="#d9c7a8" opacity="0"><animate attributeName="cx" values="4;-46" dur="1.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="r" values="3;10" dur="1.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle><circle cy="56" r="3" fill="#d9c7a8" opacity="0"><animate attributeName="cx" values="4;-46" dur="1.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="r" values="3;10" dur="1.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+        <g class="body">
+          <rect x="2" y="6" width="96" height="38" rx="3" fill="#c8643b"/>
+          <path d="M16 6V44M30 6V44M44 6V44M58 6V44M72 6V44M86 6V44" stroke="#a84f2c" stroke-width="2"/>
+          <text x="50" y="31" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="15" font-weight="900" fill="#fffaf2">dmt</text>
+          <path d="M102 16h24l16 16v12h-40z" fill="#fffaf2"/>
+          <path d="M108 21h16l10 10h-26z" fill="#9fd3ad"/>
+          <rect x="2" y="44" width="140" height="6" fill="#120d05"/>
+          <rect x="139" y="37" width="5" height="5" rx="1" fill="#ffe3bd"/>
+        </g>
+        <g class="wheel" style="transform-origin:20px 52px"><circle cx="20" cy="52" r="9" fill="#120d05"/><circle cx="20" cy="52" r="4.5" fill="#d9c7a8"/><path d="M20 44v16M12 52h16" stroke="#120d05" stroke-width="2"/></g><g class="wheel" style="transform-origin:38px 52px"><circle cx="38" cy="52" r="9" fill="#120d05"/><circle cx="38" cy="52" r="4.5" fill="#d9c7a8"/><path d="M38 44v16M30 52h16" stroke="#120d05" stroke-width="2"/></g><g class="wheel" style="transform-origin:120px 52px"><circle cx="120" cy="52" r="9" fill="#120d05"/><circle cx="120" cy="52" r="4.5" fill="#d9c7a8"/><path d="M120 44v16M112 52h16" stroke="#120d05" stroke-width="2"/></g>
+      </svg>
+      </div>
     </section>
 
     <section class="container section">

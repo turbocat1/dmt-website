@@ -26,7 +26,7 @@ items.forEach(el => {
 const targets = [...document.querySelectorAll('.reveal, .steps')];
 
 if (reduce) {
-  document.querySelectorAll('svg.route-map').forEach(s => s.pauseAnimations && s.pauseAnimations());
+  document.querySelectorAll('svg.journey, .scene svg').forEach(s => s.pauseAnimations && s.pauseAnimations());
 }
 if (reduce || !('IntersectionObserver' in window)) {
   targets.forEach(el => el.classList.add('in'));

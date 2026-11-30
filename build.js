@@ -44,6 +44,7 @@ function layout(t, file, body) {
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="${t.root}assets/css/style.css">
   <link rel="stylesheet" href="${t.root}assets/css/warm.css">
+  <link rel="stylesheet" href="${t.root}assets/css/anim.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>

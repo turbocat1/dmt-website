@@ -1,0 +1,51 @@
+/* Hero animations: journey card + highland road scene. Loaded after warm.css */
+.hero::after { display: none; }
+.truck { display: none; }
+.hero { padding-bottom: 9.5rem; }
+.hero::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 65%; z-index: 1; pointer-events: none; background: radial-gradient(60% 100% at 78% 100%, rgba(255, 184, 100, 0.38), transparent 70%); }
+
+/* ----- Journey card ----- */
+.route-card { max-width: 340px; padding: 0; background: none; border: 0; backdrop-filter: none; border-radius: 0; transform: rotate(-2deg); transition: transform 0.5s ease; }
+.route-card:hover { transform: rotate(0deg) scale(1.02); }
+.journey { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.35)); }
+.journey .ln { fill: none; stroke: #c8643b; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 2 8; animation: jflow 1.6s linear infinite; }
+.journey .contour { fill: none; stroke: #eadbc4; stroke-width: 1.3; }
+.journey .lbl { font: 700 13px 'Fraunces', Georgia, serif; fill: #17301a; text-anchor: middle; }
+.journey .hubtxt { font: 700 17px 'Fraunces', Georgia, serif; fill: #17301a; text-anchor: start; }
+html[lang="am"] .journey .lbl, html[lang="am"] .journey .hubtxt { font-family: 'Noto Serif Ethiopic', Georgia, serif; }
+@keyframes jflow { to { stroke-dashoffset: -20; } }
+
+/* ----- Sky: slow plane with contrail ----- */
+.sky { position: absolute; left: 0; right: 0; top: 12%; height: 80px; z-index: 1; overflow: hidden; pointer-events: none; }
+.plane { position: absolute; left: 0; top: 30px; display: flex; align-items: center; opacity: 0.9; animation: fly 38s linear -10s infinite; }
+.contrail { width: 220px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, rgba(255, 240, 220, 0.55)); }
+@keyframes fly { from { transform: translate(-300px, 24px); } to { transform: translate(calc(100vw + 40px), -18px); } }
+
+/* ----- Highland scene ----- */
+.scene { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; z-index: 1; overflow: hidden; pointer-events: none; }
+.scene .layer { position: absolute; left: 0; display: block; }
+.scene .far { bottom: 26px; }
+.scene .near { bottom: 20px; }
+.road { position: absolute; left: 0; right: 0; bottom: 0; height: 30px; background: #120d05; border-top: 3px solid #2b1d0c; }
+.road::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 4px; background: repeating-linear-gradient(90deg, #ffe3bd 0 34px, transparent 34px 70px); background-size: 70px 4px; animation: roadmove 1s linear infinite; }
+@keyframes roadmove { to { background-position: -70px 0; } }
+
+.rig { position: absolute; left: 24%; bottom: 12px; width: 170px; height: auto; overflow: visible; z-index: 3; }
+.rig .body { animation: bob 0.7s ease-in-out infinite alternate; }
+.rig .wheel { animation: spin 0.55s linear infinite; }
+@keyframes bob { from { transform: translateY(0); } to { transform: translateY(-1.5px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ----- Phone ----- */
+@media (max-width: 899px) {
+  .hero { padding-bottom: 8.5rem; }
+  .route-card { max-width: 280px; justify-self: start; transform: rotate(-1.5deg); }
+  .scene { height: 130px; }
+  .rig { width: 130px; left: 10%; }
+  .sky { top: 8%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky { display: none; }
+  .route-card { transform: none; }
+}

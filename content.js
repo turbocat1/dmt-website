@@ -1,3 +1,4 @@
+const { routeCard, SCENE } = require('./scene.js');
 // Page content. Edit the text here, then run: node build.js
 
 const T = {
@@ -108,10 +109,10 @@ function home(c) {
           </div>
         </div>
         <div class="route-card">
-        ${routeMap(c)}
+        ${routeCard(c)}
         </div>
       </div>
-      ${TRUCK}
+      ${SCENE}
     </section>
 
     <section class="container section">
