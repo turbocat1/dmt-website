@@ -48,9 +48,10 @@ function layout(t, file, body) {
   <link rel="stylesheet" href="${t.root}assets/css/services.css">
   <link rel="stylesheet" href="${t.root}assets/css/about.css">
   <link rel="stylesheet" href="${t.root}assets/css/quote.css">
+  <link rel="stylesheet" href="${t.root}assets/css/mobile.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class="page-${file}">
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html"><img src="${t.root}assets/img/logo.svg" alt="${t.company}" height="48"></a>

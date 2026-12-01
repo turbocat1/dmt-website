@@ -94,3 +94,27 @@ if (reduce || !('IntersectionObserver' in window)) {
     }
   });
 })();
+
+// ---------- Phone menu: close on link tap, Escape, or tap outside ----------
+(function () {
+  const t = document.querySelector('.menu-toggle');
+  const n = document.getElementById('main-nav');
+  if (!t || !n) return;
+  const close = () => { n.classList.remove('open'); t.setAttribute('aria-expanded', 'false'); };
+  n.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  document.addEventListener('click', e => { if (!n.contains(e.target) && !t.contains(e.target)) close(); });
+})();
+
+// ---------- Pause hero animations while the hero is off-screen ----------
+(function () {
+  const hero = document.querySelector('.hero');
+  if (!hero || !('IntersectionObserver' in window)) return;
+  const svgs = [...hero.querySelectorAll('svg')];
+  new IntersectionObserver(entries => {
+    const on = entries[0].isIntersecting;
+    hero.classList.toggle('paused', !on);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    svgs.forEach(s => { try { on ? s.unpauseAnimations() : s.pauseAnimations(); } catch (e) {} });
+  }).observe(hero);
+})();
